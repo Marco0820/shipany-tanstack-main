@@ -5,7 +5,7 @@
 // the generated .output/server/wrangler.json; deploy with `pnpm cf:deploy`.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "shipany-tanstack",
+  "name": "deepstudy",
   "compatibility_flags": ["nodejs_compat"],
   "observability": {
     "enabled": true,
